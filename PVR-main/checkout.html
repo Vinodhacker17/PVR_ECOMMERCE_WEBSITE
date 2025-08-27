@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+        integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+    <link rel="stylesheet" href="./nav.css">
+    <link rel="stylesheet" href="./checkout.css">
+    <title>Checkout</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="left-menu">
+                <div id="logo"><a href="index.html"><span>PVR</span></a></div>
+                <a href="#clothing-wrapper">Clothing</a>
+                <a href="#accessorieswrapper">Accessories</a>
+            </div>
+            <div id="search-wrapper">
+                <i class="fas fa-search"></i>
+                <input id="search-box" type="text" name="search" placeholder="Search for Clothing and Accessories" />
+            </div>
+            <div id="right-menu">
+                <div class="shopping-cart-wrapper">
+                    <a href="" id="cart-icon"><i id="cart-logo" class="fas fa-shopping-cart shopping-cart"></i></a>
+                    <p id="items__in__cart" class="no-of-items"></p>
+                </div>
+                <img src="./assets/rdj.jpg" />
+                <div class="profile"><img src="" alt=""></div>
+            </div>
+        </nav>
+    </header>
+    <section id="checkout-window">
+        <h2 class="checkout">Checkout</h2>
+        <h3 id="Total_Items" class="Total-items">Total Items: 1</h3>
+        <div id="list-amount-wrapper" class="list-total-wrapper">
+            <div id="List" class="list">
+                <!-- Item list will be dynamically added here -->
+            </div>
+            <div class="amount-div">
+                <h3 class="total-amount">Total Amount</h3>
+                <p id="Total" class="sum-amount">Amount Rs 2599</p>
+                <button id="placeOrder" class="place-order">Place Order</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <p class="footer-heading">Online Store</p>
+            <a href="/" class="footer-link">Men Clothing</a>
+            <a href="/" class="footer-link">Women Clothing</a>
+            <a href="/" class="footer-link">Men Accessories</a>
+            <a href="/" class="footer-link">Women Accessories</a>
+        </div>
+        <div>
+            <p class="footer-heading">Helpful Links</p>
+            <a href="/" class="footer-link">Home</a>
+            <a href="/" class="footer-link">About</a>
+            <a href="/" class="footer-link">Contact</a>
+        </div>
+        <div>
+            <p class="footer-heading">Partners</p>
+            <a href="/" class="footer-link">Zara</a>
+            <a href="/" class="footer-link">Pantaloons</a>
+            <a href="/" class="footer-link">Levis</a>
+            <a href="/" class="footer-link">UCB</a>
+            <a href="/" class="footer-link">+ Many More</a>
+        </div>
+        <div>
+            <p class="footer-heading">Address</p>
+            <p href="/" class="footer-link">Building b</p>
+            <p href="/" class="footer-link">DSU</p>
+            <p href="/" class="footer-link">KA-560100</p>
+            <p href="/" class="footer-link">INDIA</p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="./checkout.js"></script>
+</body>
+</html>
